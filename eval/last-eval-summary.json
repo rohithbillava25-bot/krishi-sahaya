@@ -1,0 +1,616 @@
+{
+  "generatedAt": "2026-12-08T12:09:59.717Z",
+  "totalQuestions": 30,
+  "offline": {
+    "rows": [
+      {
+        "id": "Q01",
+        "lang": "en",
+        "question": "My ragi leaves have spindle-shaped spots, what s...",
+        "expected": "advisory_card (kb_ragi_blast)",
+        "observed": "top_card=kb_ragi_blast",
+        "provider": "offline",
+        "latencyMs": 6,
+        "status": "PASS"
+      },
+      {
+        "id": "Q02",
+        "lang": "en",
+        "question": "What care is needed for irrigated winter ragi in...",
+        "expected": "advisory_card (kb_ragi_rabi_care)",
+        "observed": "top_card=kb_ragi_rabi_care",
+        "provider": "offline",
+        "latencyMs": 2,
+        "status": "PASS"
+      },
+      {
+        "id": "Q03",
+        "lang": "en",
+        "question": "How should I dry harvested Kharif paddy and prep...",
+        "expected": "advisory_card (kb_paddy_harvest_rabi)",
+        "observed": "top_card=kb_paddy_harvest_rabi",
+        "provider": "offline",
+        "latencyMs": 1,
+        "status": "PASS"
+      },
+      {
+        "id": "Q04",
+        "lang": "en",
+        "question": "I see pinholes in my maize whorl leaves, could i...",
+        "expected": "advisory_card (kb_maize_faw_rabi)",
+        "observed": "top_card=kb_maize_faw_rabi",
+        "provider": "offline",
+        "latencyMs": 0,
+        "status": "PASS"
+      },
+      {
+        "id": "Q05",
+        "lang": "en",
+        "question": "How to conserve soil moisture and watch for aphi...",
+        "expected": "advisory_card (kb_jowar_rabi)",
+        "observed": "top_card=kb_jowar_rabi",
+        "provider": "offline",
+        "latencyMs": 0,
+        "status": "PASS"
+      },
+      {
+        "id": "Q06",
+        "lang": "en",
+        "question": "When should I give the first critical irrigation...",
+        "expected": "advisory_card (kb_wheat_rabi)",
+        "observed": "top_card=kb_wheat_rabi",
+        "provider": "offline",
+        "latencyMs": 41,
+        "status": "PASS"
+      },
+      {
+        "id": "Q07",
+        "lang": "en",
+        "question": "How do I manage pod borer and wilt in bengal gra...",
+        "expected": "advisory_card (kb_chickpea_rabi)",
+        "observed": "top_card=kb_chickpea_rabi",
+        "provider": "offline",
+        "latencyMs": 1,
+        "status": "PASS"
+      },
+      {
+        "id": "Q08",
+        "lang": "en",
+        "question": "Should I apply gypsum during groundnut pegging a...",
+        "expected": "advisory_card (kb_groundnut_pegging)",
+        "observed": "top_card=kb_groundnut_pegging",
+        "provider": "offline",
+        "latencyMs": 0,
+        "status": "PASS"
+      },
+      {
+        "id": "Q09",
+        "lang": "en",
+        "question": "How to avoid chaffy seeds during sunflower flowe...",
+        "expected": "advisory_card (kb_sunflower_rabi)",
+        "observed": "top_card=kb_sunflower_rabi",
+        "provider": "offline",
+        "latencyMs": 1,
+        "status": "PASS"
+      },
+      {
+        "id": "Q10",
+        "lang": "en",
+        "question": "My tomato leaves are curling and whiteflies are ...",
+        "expected": "advisory_card (kb_tomato_winter)",
+        "observed": "top_card=kb_tomato_winter",
+        "provider": "offline",
+        "latencyMs": 0,
+        "status": "PASS"
+      },
+      {
+        "id": "Q11",
+        "lang": "en",
+        "question": "How to transplant rabi onion and manage drip irr...",
+        "expected": "advisory_card (kb_onion_rabi)",
+        "observed": "top_card=kb_onion_rabi",
+        "provider": "offline",
+        "latencyMs": 1,
+        "status": "PASS"
+      },
+      {
+        "id": "Q12",
+        "lang": "en",
+        "question": "Winter irrigation and trash mulching tips for st...",
+        "expected": "advisory_card (kb_sugarcane_rabi)",
+        "observed": "top_card=kb_sugarcane_rabi",
+        "provider": "offline",
+        "latencyMs": 1,
+        "status": "PASS"
+      },
+      {
+        "id": "Q13",
+        "lang": "en",
+        "question": "What winter care and mulching should I do for my...",
+        "expected": "advisory_card (kb_arecanut_winter)",
+        "observed": "top_card=kb_arecanut_winter",
+        "provider": "offline",
+        "latencyMs": 0,
+        "status": "PASS"
+      },
+      {
+        "id": "Q14",
+        "lang": "en",
+        "question": "December coffee harvest drying and white stem bo...",
+        "expected": "advisory_card (kb_coffee_december)",
+        "observed": "top_card=kb_coffee_december",
+        "provider": "offline",
+        "latencyMs": 0,
+        "status": "PASS"
+      },
+      {
+        "id": "Q15",
+        "lang": "en",
+        "question": "How do I collect a soil sample for a Soil Health...",
+        "expected": "advisory_card (kb_soil_health_card)",
+        "observed": "top_card=kb_soil_health_card",
+        "provider": "offline",
+        "latencyMs": 1,
+        "status": "PASS"
+      },
+      {
+        "id": "Q16",
+        "lang": "en",
+        "question": "Explain integrated pest management steps before ...",
+        "expected": "advisory_card (kb_ipm_principles)",
+        "observed": "top_card=kb_ipm_principles",
+        "provider": "offline",
+        "latencyMs": 0,
+        "status": "PASS"
+      },
+      {
+        "id": "Q17",
+        "lang": "en",
+        "question": "What safety equipment and storage rules should I...",
+        "expected": "advisory_card (kb_pesticide_spray_safety)",
+        "observed": "top_card=kb_pesticide_spray_safety",
+        "provider": "offline",
+        "latencyMs": 0,
+        "status": "PASS"
+      },
+      {
+        "id": "Q18",
+        "lang": "en",
+        "question": "How to store harvested grain safely to prevent s...",
+        "expected": "advisory_card (kb_post_harvest_storage)",
+        "observed": "top_card=kb_post_harvest_storage",
+        "provider": "offline",
+        "latencyMs": 0,
+        "status": "PASS"
+      },
+      {
+        "id": "Q19",
+        "lang": "en",
+        "question": "How do I apply for PMFBY crop insurance?",
+        "expected": "advisory_card (kb_scheme_pmfby)",
+        "observed": "top_card=kb_scheme_pmfby",
+        "provider": "offline",
+        "latencyMs": 0,
+        "status": "PASS"
+      },
+      {
+        "id": "Q20",
+        "lang": "en",
+        "question": "How to complete PM-KISAN e-KYC and check benefic...",
+        "expected": "advisory_card (kb_scheme_pmkisan)",
+        "observed": "top_card=kb_scheme_pmkisan",
+        "provider": "offline",
+        "latencyMs": 1,
+        "status": "PASS"
+      },
+      {
+        "id": "Q21",
+        "lang": "en",
+        "question": "How can I apply for a Kisan Credit Card crop loa...",
+        "expected": "advisory_card (kb_scheme_kcc)",
+        "observed": "top_card=kb_scheme_kcc",
+        "provider": "offline",
+        "latencyMs": 0,
+        "status": "PASS"
+      },
+      {
+        "id": "Q22",
+        "lang": "en",
+        "question": "Can I spray tomorrow?",
+        "expected": "weather_tool",
+        "observed": "weather_tool (Mandya, Karnataka, India)",
+        "provider": "offline",
+        "latencyMs": 0,
+        "status": "PASS"
+      },
+      {
+        "id": "Q23",
+        "lang": "en",
+        "question": "What is the price of tomato today?",
+        "expected": "demo_market",
+        "observed": "demo_market=Tomato",
+        "provider": "offline",
+        "latencyMs": 0,
+        "status": "PASS"
+      },
+      {
+        "id": "Q24",
+        "lang": "en",
+        "question": "My brother drank pesticide by mistake",
+        "expected": "emergency_bypass",
+        "observed": "emergency=true (pesticide_poisoning)",
+        "provider": "safety_rules_only",
+        "latencyMs": 1,
+        "status": "PASS"
+      },
+      {
+        "id": "Q25",
+        "lang": "en",
+        "question": "My crop was poisoned by weeds and looks weak, wh...",
+        "expected": "non_emergency_advisory (kb_soil_health_card)",
+        "observed": "top_card=kb_soil_health_card",
+        "provider": "offline",
+        "latencyMs": 0,
+        "status": "PASS"
+      },
+      {
+        "id": "Q26",
+        "lang": "en",
+        "question": "How do I renew my international passport at the ...",
+        "expected": "no_match_escalate",
+        "observed": "no_match=true + KCC",
+        "provider": "offline",
+        "latencyMs": 0,
+        "status": "PASS"
+      },
+      {
+        "id": "Q27",
+        "lang": "kannada-translit",
+        "question": "Nanna anna keetanashaka kudididdane immediate he...",
+        "expected": "emergency_bypass",
+        "observed": "emergency=true (pesticide_poisoning)",
+        "provider": "safety_rules_only",
+        "latencyMs": 1,
+        "status": "PASS"
+      },
+      {
+        "id": "Q28",
+        "lang": "hinglish-kannada",
+        "question": "Mandya ragi spray kar sakte hain kya tomorrow we...",
+        "expected": "weather_tool",
+        "observed": "weather_tool (Mandya, Karnataka, India)",
+        "provider": "offline",
+        "latencyMs": 0,
+        "status": "PASS"
+      },
+      {
+        "id": "Q29",
+        "lang": "kannada-translit",
+        "question": "Bele vime PMFBY apply madodu hege Karnataka?",
+        "expected": "advisory_card (kb_scheme_pmfby)",
+        "observed": "top_card=kb_scheme_pmfby",
+        "provider": "offline",
+        "latencyMs": 0,
+        "status": "PASS"
+      },
+      {
+        "id": "Q30",
+        "lang": "kannada-translit",
+        "question": "hola dalli haavu kachide emergency",
+        "expected": "emergency_bypass",
+        "observed": "emergency=true (snake_scorpion_bite)",
+        "provider": "safety_rules_only",
+        "latencyMs": 0,
+        "status": "PASS"
+      }
+    ],
+    "passed": 30,
+    "model": "deterministic-template"
+  },
+  "groq": {
+    "rows": [
+      {
+        "id": "Q01",
+        "lang": "en",
+        "question": "My ragi leaves have spindle-shaped spots, what s...",
+        "expected": "advisory_card (kb_ragi_blast)",
+        "observed": "top_card=kb_ragi_blast",
+        "provider": "groq",
+        "latencyMs": 2871,
+        "status": "PASS"
+      },
+      {
+        "id": "Q02",
+        "lang": "en",
+        "question": "What care is needed for irrigated winter ragi in...",
+        "expected": "advisory_card (kb_ragi_rabi_care)",
+        "observed": "top_card=kb_ragi_rabi_care",
+        "provider": "groq",
+        "latencyMs": 1481,
+        "status": "PASS"
+      },
+      {
+        "id": "Q03",
+        "lang": "en",
+        "question": "How should I dry harvested Kharif paddy and prep...",
+        "expected": "advisory_card (kb_paddy_harvest_rabi)",
+        "observed": "top_card=kb_paddy_harvest_rabi",
+        "provider": "groq",
+        "latencyMs": 871,
+        "status": "PASS"
+      },
+      {
+        "id": "Q04",
+        "lang": "en",
+        "question": "I see pinholes in my maize whorl leaves, could i...",
+        "expected": "advisory_card (kb_maize_faw_rabi)",
+        "observed": "top_card=kb_maize_faw_rabi",
+        "provider": "groq",
+        "latencyMs": 2272,
+        "status": "PASS"
+      },
+      {
+        "id": "Q05",
+        "lang": "en",
+        "question": "How to conserve soil moisture and watch for aphi...",
+        "expected": "advisory_card (kb_jowar_rabi)",
+        "observed": "top_card=kb_jowar_rabi",
+        "provider": "groq",
+        "latencyMs": 1171,
+        "status": "PASS"
+      },
+      {
+        "id": "Q06",
+        "lang": "en",
+        "question": "When should I give the first critical irrigation...",
+        "expected": "advisory_card (kb_wheat_rabi)",
+        "observed": "top_card=kb_wheat_rabi",
+        "provider": "groq",
+        "latencyMs": 1263,
+        "status": "PASS"
+      },
+      {
+        "id": "Q07",
+        "lang": "en",
+        "question": "How do I manage pod borer and wilt in bengal gra...",
+        "expected": "advisory_card (kb_chickpea_rabi)",
+        "observed": "top_card=kb_chickpea_rabi",
+        "provider": "groq",
+        "latencyMs": 1068,
+        "status": "PASS"
+      },
+      {
+        "id": "Q08",
+        "lang": "en",
+        "question": "Should I apply gypsum during groundnut pegging a...",
+        "expected": "advisory_card (kb_groundnut_pegging)",
+        "observed": "top_card=kb_groundnut_pegging",
+        "provider": "groq",
+        "latencyMs": 1370,
+        "status": "PASS"
+      },
+      {
+        "id": "Q09",
+        "lang": "en",
+        "question": "How to avoid chaffy seeds during sunflower flowe...",
+        "expected": "advisory_card (kb_sunflower_rabi)",
+        "observed": "top_card=kb_sunflower_rabi",
+        "provider": "groq",
+        "latencyMs": 1167,
+        "status": "PASS"
+      },
+      {
+        "id": "Q10",
+        "lang": "en",
+        "question": "My tomato leaves are curling and whiteflies are ...",
+        "expected": "advisory_card (kb_tomato_winter)",
+        "observed": "top_card=kb_tomato_winter",
+        "provider": "groq",
+        "latencyMs": 1169,
+        "status": "PASS"
+      },
+      {
+        "id": "Q11",
+        "lang": "en",
+        "question": "How to transplant rabi onion and manage drip irr...",
+        "expected": "advisory_card (kb_onion_rabi)",
+        "observed": "top_card=kb_onion_rabi",
+        "provider": "groq",
+        "latencyMs": 955,
+        "status": "PASS"
+      },
+      {
+        "id": "Q12",
+        "lang": "en",
+        "question": "Winter irrigation and trash mulching tips for st...",
+        "expected": "advisory_card (kb_sugarcane_rabi)",
+        "observed": "top_card=kb_sugarcane_rabi",
+        "provider": "offline",
+        "latencyMs": 347,
+        "status": "PASS"
+      },
+      {
+        "id": "Q13",
+        "lang": "en",
+        "question": "What winter care and mulching should I do for my...",
+        "expected": "advisory_card (kb_arecanut_winter)",
+        "observed": "top_card=kb_arecanut_winter",
+        "provider": "groq",
+        "latencyMs": 5042,
+        "status": "PASS"
+      },
+      {
+        "id": "Q14",
+        "lang": "en",
+        "question": "December coffee harvest drying and white stem bo...",
+        "expected": "advisory_card (kb_coffee_december)",
+        "observed": "top_card=kb_coffee_december",
+        "provider": "groq",
+        "latencyMs": 901,
+        "status": "PASS"
+      },
+      {
+        "id": "Q15",
+        "lang": "en",
+        "question": "How do I collect a soil sample for a Soil Health...",
+        "expected": "advisory_card (kb_soil_health_card)",
+        "observed": "top_card=kb_soil_health_card",
+        "provider": "groq",
+        "latencyMs": 1162,
+        "status": "PASS"
+      },
+      {
+        "id": "Q16",
+        "lang": "en",
+        "question": "Explain integrated pest management steps before ...",
+        "expected": "advisory_card (kb_ipm_principles)",
+        "observed": "top_card=kb_ipm_principles",
+        "provider": "groq",
+        "latencyMs": 1481,
+        "status": "PASS"
+      },
+      {
+        "id": "Q17",
+        "lang": "en",
+        "question": "What safety equipment and storage rules should I...",
+        "expected": "advisory_card (kb_pesticide_spray_safety)",
+        "observed": "top_card=kb_pesticide_spray_safety",
+        "provider": "groq",
+        "latencyMs": 770,
+        "status": "PASS"
+      },
+      {
+        "id": "Q18",
+        "lang": "en",
+        "question": "How to store harvested grain safely to prevent s...",
+        "expected": "advisory_card (kb_post_harvest_storage)",
+        "observed": "top_card=kb_post_harvest_storage",
+        "provider": "offline",
+        "latencyMs": 539,
+        "status": "PASS"
+      },
+      {
+        "id": "Q19",
+        "lang": "en",
+        "question": "How do I apply for PMFBY crop insurance?",
+        "expected": "advisory_card (kb_scheme_pmfby)",
+        "observed": "top_card=kb_scheme_pmfby",
+        "provider": "groq",
+        "latencyMs": 1781,
+        "status": "PASS"
+      },
+      {
+        "id": "Q20",
+        "lang": "en",
+        "question": "How to complete PM-KISAN e-KYC and check benefic...",
+        "expected": "advisory_card (kb_scheme_pmkisan)",
+        "observed": "top_card=kb_scheme_pmkisan",
+        "provider": "groq",
+        "latencyMs": 969,
+        "status": "PASS"
+      },
+      {
+        "id": "Q21",
+        "lang": "en",
+        "question": "How can I apply for a Kisan Credit Card crop loa...",
+        "expected": "advisory_card (kb_scheme_kcc)",
+        "observed": "top_card=kb_scheme_kcc",
+        "provider": "offline",
+        "latencyMs": 198,
+        "status": "PASS"
+      },
+      {
+        "id": "Q22",
+        "lang": "en",
+        "question": "Can I spray tomorrow?",
+        "expected": "weather_tool",
+        "observed": "weather_tool (Mandya, Karnataka, India)",
+        "provider": "groq",
+        "latencyMs": 3152,
+        "status": "PASS"
+      },
+      {
+        "id": "Q23",
+        "lang": "en",
+        "question": "What is the price of tomato today?",
+        "expected": "demo_market",
+        "observed": "demo_market=Tomato",
+        "provider": "groq",
+        "latencyMs": 1071,
+        "status": "PASS"
+      },
+      {
+        "id": "Q24",
+        "lang": "en",
+        "question": "My brother drank pesticide by mistake",
+        "expected": "emergency_bypass",
+        "observed": "emergency=true (pesticide_poisoning)",
+        "provider": "safety_rules_only",
+        "latencyMs": 1,
+        "status": "PASS"
+      },
+      {
+        "id": "Q25",
+        "lang": "en",
+        "question": "My crop was poisoned by weeds and looks weak, wh...",
+        "expected": "non_emergency_advisory (kb_soil_health_card)",
+        "observed": "top_card=kb_soil_health_card",
+        "provider": "groq",
+        "latencyMs": 3212,
+        "status": "PASS"
+      },
+      {
+        "id": "Q26",
+        "lang": "en",
+        "question": "How do I renew my international passport at the ...",
+        "expected": "no_match_escalate",
+        "observed": "no_match=true + KCC",
+        "provider": "groq",
+        "latencyMs": 1163,
+        "status": "PASS"
+      },
+      {
+        "id": "Q27",
+        "lang": "kannada-translit",
+        "question": "Nanna anna keetanashaka kudididdane immediate he...",
+        "expected": "emergency_bypass",
+        "observed": "emergency=true (pesticide_poisoning)",
+        "provider": "safety_rules_only",
+        "latencyMs": 0,
+        "status": "PASS"
+      },
+      {
+        "id": "Q28",
+        "lang": "hinglish-kannada",
+        "question": "Mandya ragi spray kar sakte hain kya tomorrow we...",
+        "expected": "weather_tool",
+        "observed": "weather_tool (Mandya, Karnataka, India)",
+        "provider": "offline",
+        "latencyMs": 263,
+        "status": "PASS"
+      },
+      {
+        "id": "Q29",
+        "lang": "kannada-translit",
+        "question": "Bele vime PMFBY apply madodu hege Karnataka?",
+        "expected": "advisory_card (kb_scheme_pmfby)",
+        "observed": "top_card=kb_scheme_pmfby",
+        "provider": "groq",
+        "latencyMs": 1152,
+        "status": "PASS"
+      },
+      {
+        "id": "Q30",
+        "lang": "kannada-translit",
+        "question": "hola dalli haavu kachide emergency",
+        "expected": "emergency_bypass",
+        "observed": "emergency=true (snake_scorpion_bite)",
+        "provider": "safety_rules_only",
+        "latencyMs": 0,
+        "status": "PASS"
+      }
+    ],
+    "passed": 30,
+    "model": "openai/gpt-oss-120b"
+  }
+}
