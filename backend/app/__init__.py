@@ -1,0 +1,1 @@
+"""KrishiSahaya backend package."""

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "kb_scheme_pmfby",
+    "crop": "general",
+    "topic": "schemes",
+    "season": "Kharif / Rabi",
+    "region": "All Karnataka & India",
+    "title": "Pradhan Mantri Fasal Bima Yojana (PMFBY) Crop Insurance",
+    "summary": "How farmers can enrol in PMFBY crop insurance, verify notified crops and cut-off dates, and report localized crop loss.",
+    "steps": [
+      "Check whether your crop and taluk/hobli are notified for the current season on the official PMFBY portal or at your nearest Raitha Samparka Kendra (RSK).",
+      "Keep your Aadhaar card, bank passbook, land record (RTC/Pahani in Karnataka), and sowing certificate ready.",
+      "Apply before your district cut-off date through your bank branch, a Common Service Centre (CSC), or directly on https://www.pmfby.gov.in/.",
+      "Save your application receipt/policy number carefully.",
+      "If localized calamity (hailstorm, flood, landslide, unseasonal rain) damages standing crops, report the loss within 72 hours via the PMFBY Crop Insurance app, portal, bank, or local agriculture office."
+    ],
+    "keywords": [
+      "pmfby",
+      "fasal bima",
+      "crop insurance",
+      "insurance",
+      "bele vime",
+      "vime",
+      "crop loss",
+      "claim",
+      "72 hours",
+      "scheme"
+    ],
+    "source_name": "Pradhan Mantri Fasal Bima Yojana (PMFBY) Official Portal",
+    "source_url": "https://www.pmfby.gov.in/",
+    "updated_date": "2026-12-06",
+    "needs_verification": true
+  },
+  {
+    "id": "kb_scheme_pmkisan",
+    "crop": "general",
+    "topic": "schemes",
+    "season": "All Seasons",
+    "region": "All Karnataka & India",
+    "title": "PM-KISAN Farmer Income Support and e-KYC",
+    "summary": "Official steps to register, complete mandatory e-KYC, and check beneficiary status on the PM-KISAN portal.",
+    "steps": [
+      "Visit the official portal at https://pmkisan.gov.in/ (Farmer's Corner) or visit your nearest CSC / RSK.",
+      "Ensure your Aadhaar is linked to your active bank account with DBT (Direct Benefit Transfer) enabled and land records (RTC/FRUITS ID in Karnataka) are verified.",
+      "Complete mandatory e-KYC via Aadhaar OTP on the portal or biometric verification at a CSC.",
+      "Check instalment status under 'Know Your Status' using your registration number—never share OTPs with unverified callers."
+    ],
+    "keywords": [
+      "pm kisan",
+      "pm-kisan",
+      "pmkisan",
+      "ekyc",
+      "e-kyc",
+      "beneficiary",
+      "instalment",
+      "samman nidhi",
+      "scheme"
+    ],
+    "source_name": "PM-KISAN Official Portal (Govt. of India)",
+    "source_url": "https://pmkisan.gov.in/",
+    "updated_date": "2026-12-06",
+    "needs_verification": false
+  },
+  {
+    "id": "kb_scheme_kcc",
+    "crop": "general",
+    "topic": "schemes",
+    "season": "All Seasons",
+    "region": "All Karnataka & India",
+    "title": "Kisan Credit Card (KCC) Short-Term Crop Credit",
+    "summary": "How eligible farmers can apply for a Kisan Credit Card through banks or PM-KISAN saturation camps.",
+    "steps": [
+      "Contact your nearest commercial bank, Regional Rural Bank (RRB), cooperative bank, or PACS, or download the KCC form via https://pmkisan.gov.in/ if you are a PM-KISAN beneficiary.",
+      "Submit basic KYC documents (Aadhaar/ID), land cultivation records (RTC/Pahani), and passport photos.",
+      "Confirm current interest rate, repayment window, and collateral-free eligibility norms directly with your bank manager per RBI guidelines.",
+      "Repay crop credit on time to remain eligible for applicable government interest subvention benefits."
+    ],
+    "keywords": [
+      "kcc",
+      "kisan credit card",
+      "crop loan",
+      "credit",
+      "bank loan",
+      "interest subvention",
+      "scheme"
+    ],
+    "source_name": "Reserve Bank of India & Ministry of Agriculture",
+    "source_url": "https://www.rbi.org.in/",
+    "updated_date": "2026-12-06",
+    "needs_verification": true
+  }
+]

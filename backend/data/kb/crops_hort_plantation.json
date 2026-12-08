@@ -1,0 +1,147 @@
+[
+  {
+    "id": "kb_tomato_winter",
+    "crop": "tomato",
+    "topic": "pest_disease",
+    "season": "Rabi / Winter (December)",
+    "region": "South & Central Karnataka (Kolar, Chikkaballapura, Mandya, Bengaluru)",
+    "title": "Tomato Winter Irrigation and Leaf Curl Virus Prevention",
+    "summary": "Regular moisture management, staking, and whitefly vector hygiene for Rabi tomato.",
+    "steps": [
+      "Provide light, regular irrigation (drip if available) so soil moisture stays steady and fruit cracking or flower drop is reduced.",
+      "Use staking and remove diseased lower leaves touching wet soil.",
+      "Install yellow sticky traps to monitor whiteflies, which spread Tomato Leaf Curl Virus.",
+      "Uproot and destroy severely curled, stunted virus-infected plants early so whiteflies do not spread the virus to healthy rows.",
+      "For approved whitefly or blight control products and waiting periods before harvest, check with your KVK or horticultural officer and follow the label."
+    ],
+    "keywords": [
+      "tomato",
+      "leaf curl",
+      "whitefly",
+      "yellow sticky trap",
+      "flower drop",
+      "blight",
+      "staking"
+    ],
+    "source_name": "ICAR-IIHR (Bengaluru) & IMD Agromet Advisories",
+    "source_url": "https://iihr.res.in/",
+    "updated_date": "2026-12-06",
+    "needs_verification": true
+  },
+  {
+    "id": "kb_onion_rabi",
+    "crop": "onion",
+    "topic": "crop_advisory",
+    "season": "Rabi / Winter (December)",
+    "region": "North & Central Karnataka",
+    "title": "Rabi Onion Transplanting and Irrigation Management",
+    "summary": "Raised-bed transplanting, early weed control, and micro-irrigation practices for Rabi onion.",
+    "steps": [
+      "Transplant healthy, uniform seedlings onto raised beds or flat beds with drainage channels so water does not stagnate around bulbs.",
+      "Use drip or sprinkler irrigation where available to save water and keep soil moisture even.",
+      "Keep the field strictly weed-free during the first 30 to 45 days after transplanting.",
+      "Inspect leaves for purple blotch or thrips (silvery streaks); consult your KVK officer if symptoms appear."
+    ],
+    "keywords": [
+      "onion",
+      "eerulli",
+      "rabi onion",
+      "transplanting",
+      "raised bed",
+      "thrips",
+      "purple blotch",
+      "drip"
+    ],
+    "source_name": "ICAR-DOGR & UAS Dharwad",
+    "source_url": "https://uasd.edu/",
+    "updated_date": "2026-12-06",
+    "needs_verification": true
+  },
+  {
+    "id": "kb_sugarcane_rabi",
+    "crop": "sugarcane",
+    "topic": "crop_advisory",
+    "season": "Winter Standing Crop (December)",
+    "region": "Mandya, Belagavi, Bagalkote, Mysuru",
+    "title": "Sugarcane Winter Irrigation, Mulching, and Rust Watch",
+    "summary": "Trash mulching, earthing-up, and monitoring standing sugarcane for rust and borers during winter.",
+    "steps": [
+      "Irrigate standing sugarcane at steady intervals suited to your soil type, avoiding prolonged water stress or stagnation.",
+      "Use sugarcane trash mulching in furrows to conserve soil moisture and suppress weeds.",
+      "Complete earthing-up on time to reduce lodging of tall canes.",
+      "Watch lower leaves for orange-brown rust pustules and inspect shoots for borer holes; ask your KVK or sugar factory agronomist for approved control measures."
+    ],
+    "keywords": [
+      "sugarcane",
+      "kabbu",
+      "trash mulching",
+      "earthing up",
+      "lodging",
+      "rust",
+      "borer"
+    ],
+    "source_name": "ICAR-Sugarcane Breeding Institute & UAS Bangalore",
+    "source_url": "https://sugarcane.res.in/",
+    "updated_date": "2026-12-06",
+    "needs_verification": false
+  },
+  {
+    "id": "kb_arecanut_winter",
+    "crop": "arecanut",
+    "topic": "crop_advisory",
+    "season": "Post-Monsoon / Winter (December)",
+    "region": "Malnad & Coastal Karnataka (Shivamogga, Dakshina Kannada, Uttara Kannada, Udupi)",
+    "title": "Arecanut Winter Mulching, Irrigation, and Garden Sanitation",
+    "summary": "Dry-season basin mulching, scheduled irrigation, and post-monsoon sanitation for Karnataka arecanut gardens.",
+    "steps": [
+      "Collect and destroy fallen, diseased nuts and dried inflorescence debris to cut down carry-over fungal inoculum.",
+      "Apply organic leaf or husk mulch around palm basins to keep roots cool and hold winter moisture.",
+      "Begin scheduled basin or drip irrigation once post-monsoon soil moisture drops.",
+      "For suspected yellow leaf disease or fruit rot follow-ups, consult ICAR-CPCRI Regional Station Vittal or your district Horticulture Officer."
+    ],
+    "keywords": [
+      "arecanut",
+      "areca",
+      "adike",
+      "koleroga",
+      "fruit rot",
+      "mulching",
+      "malnad",
+      "vittal"
+    ],
+    "source_name": "ICAR-CPCRI (Regional Station Vittal, Karnataka)",
+    "source_url": "https://cpcri.gov.in/",
+    "updated_date": "2026-12-06",
+    "needs_verification": false
+  },
+  {
+    "id": "kb_coffee_december",
+    "crop": "coffee",
+    "topic": "crop_advisory",
+    "season": "Winter Harvest (December)",
+    "region": "Kodagu, Chikkamagaluru, Hassan",
+    "title": "Coffee December Harvest Hygiene and Stem Borer Care",
+    "summary": "Selective ripe picking, clean drying, and post-harvest white stem borer vigilance in Karnataka coffee estates.",
+    "steps": [
+      "Pick only fully ripe berries cleanly and keep clean drying yards/tables separate from soil to preserve cup quality.",
+      "Dry parchment or cherry coffee evenly with frequent raking and protect against sudden winter mist or showers.",
+      "Inspect Arabica main stems for ridges or bore-holes from White Stem Borer; uproot and burn heavily infested dead plants cleanly.",
+      "Follow Coffee Board of India regional advisories for shade regulation and post-harvest leaf rust care."
+    ],
+    "keywords": [
+      "coffee",
+      "arabica",
+      "robusta",
+      "harvest",
+      "drying",
+      "white stem borer",
+      "leaf rust",
+      "kodagu",
+      "chikkamagaluru"
+    ],
+    "source_name": "Coffee Board of India",
+    "source_url": "https://coffeeboard.gov.in/",
+    "updated_date": "2026-12-06",
+    "needs_verification": true
+  }
+]

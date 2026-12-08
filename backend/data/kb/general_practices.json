@@ -1,0 +1,148 @@
+[
+  {
+    "id": "kb_soil_health_card",
+    "crop": "general",
+    "topic": "crop_advisory",
+    "season": "Pre-Sowing / All Seasons",
+    "region": "All Karnataka & India",
+    "title": "Soil Testing and Soil Health Card (SHC) Guidance",
+    "summary": "How to collect a clean composite soil sample and use your Soil Health Card to balance fertilizers and avoid waste.",
+    "steps": [
+      "Collect soil samples after harvest and before applying fresh manure or fertilizer.",
+      "Take 8 to 10 sub-samples in a zig-zag pattern from 15 cm depth (for field crops), avoiding bunds, manure heaps, and water channels.",
+      "Mix sub-samples cleanly in a bucket, dry in shade, and pack about 500 g with your name, survey number, and planned crop.",
+      "Submit the sample at your nearest Raitha Samparka Kendra (RSK), KVK soil lab, or check your card on the Soil Health Card portal.",
+      "Follow the card's recommended organic manure, NPK, and micronutrient balance rather than over-applying urea."
+    ],
+    "keywords": [
+      "soil test",
+      "soil testing",
+      "soil health card",
+      "shc",
+      "fertilizer",
+      "npk",
+      "micronutrient",
+      "ph"
+    ],
+    "source_name": "Soil Health Card Portal (DAC&FW)",
+    "source_url": "https://soilhealth.dac.gov.in/",
+    "updated_date": "2026-12-06",
+    "needs_verification": false
+  },
+  {
+    "id": "kb_ipm_principles",
+    "crop": "general",
+    "topic": "pest_disease",
+    "season": "All Seasons",
+    "region": "All Karnataka & India",
+    "title": "Integrated Pest Management (IPM) Approach",
+    "summary": "Step-by-step IPM sequence prioritizing field hygiene, resistant varieties, traps, and biologicals before chemical sprays.",
+    "steps": [
+      "Start with clean seed, summer ploughing, crop rotation, and resistant varieties suited to your district.",
+      "Scout fields twice a week so you catch early eggs or isolated spots before pests multiply.",
+      "Use mechanical and biological tools first: remove infested shoots, set pheromone/sticky traps, and protect beneficial spiders and ladybird beetles.",
+      "Spray chemicals only when pest damage crosses local threshold levels, and confirm the exact approved product and dose with your KVK or agriculture officer."
+    ],
+    "keywords": [
+      "ipm",
+      "integrated pest management",
+      "pheromone trap",
+      "sticky trap",
+      "beneficial insects",
+      "pest control",
+      "biological"
+    ],
+    "source_name": "Directorate of Plant Protection (PPQS / CIB&RC)",
+    "source_url": "https://ppqs.gov.in/",
+    "updated_date": "2026-12-06",
+    "needs_verification": false
+  },
+  {
+    "id": "kb_pesticide_spray_safety",
+    "crop": "general",
+    "topic": "weather",
+    "season": "All Seasons",
+    "region": "All Karnataka & India",
+    "title": "Safe Pesticide Handling and Weather-Aware Spraying",
+    "summary": "Weather timing, protective equipment, label reading, and safe storage rules whenever spraying is advised by an officer.",
+    "steps": [
+      "Check the local forecast before mixing spray solution: avoid spraying before expected rain or when wind is strong, and prefer calm early morning hours.",
+      "Read the pesticide bottle label and colour toxicity triangle carefully; use only CIB&RC-registered products recommended by your KVK/RSK.",
+      "Wear protective gloves, mask, eyewear, long sleeves, and closed shoes while mixing and spraying, and walk crosswind so mist blows away from you.",
+      "Never eat, drink, or smoke while handling chemicals; wash hands and clothes separately with soap afterwards.",
+      "Store leftover containers locked out of reach of children and food, and triple-rinse empty containers before safe disposal."
+    ],
+    "keywords": [
+      "spray",
+      "spraying",
+      "pesticide safety",
+      "wind",
+      "rain",
+      "ppe",
+      "mask",
+      "label",
+      "storage"
+    ],
+    "source_name": "CIB&RC (PPQS) & IMD Agromet Services",
+    "source_url": "https://ppqs.gov.in/",
+    "updated_date": "2026-12-06",
+    "needs_verification": false
+  },
+  {
+    "id": "kb_water_management_rabi",
+    "crop": "general",
+    "topic": "crop_advisory",
+    "season": "Rabi / Winter (December)",
+    "region": "All Karnataka",
+    "title": "Rabi Water Management and Micro-Irrigation",
+    "summary": "Stretching limited winter water supplies using critical-stage irrigation, mulching, and drip or sprinkler systems.",
+    "steps": [
+      "Prioritize irrigation at critical growth stages (such as CRI in wheat, flowering/pegging in groundnut, and flowering in pulses).",
+      "Irrigate early in the morning or evening to minimize evaporation loss.",
+      "Use crop residue or organic mulching between rows to hold soil moisture and cool the root zone.",
+      "Check with your Raitha Samparka Kendra (RSK) about state micro-irrigation (drip/sprinkler) support schemes."
+    ],
+    "keywords": [
+      "water management",
+      "irrigation",
+      "drip",
+      "sprinkler",
+      "mulching",
+      "moisture",
+      "drought"
+    ],
+    "source_name": "Karnataka Dept. of Agriculture (Raita Mitra) & IMD Agromet",
+    "source_url": "https://imdagrimet.gov.in/",
+    "updated_date": "2026-12-06",
+    "needs_verification": false
+  },
+  {
+    "id": "kb_post_harvest_storage",
+    "crop": "general",
+    "topic": "crop_advisory",
+    "season": "Post-Harvest (December)",
+    "region": "All Karnataka & India",
+    "title": "Post-Harvest Grain Drying and Safe Storage",
+    "summary": "Reducing post-harvest mould and storage weevil losses in harvested Kharif grains and pulses.",
+    "steps": [
+      "Clean harvested grain thoroughly to remove broken kernels, chaff, and dust before storage.",
+      "Sun-dry produce on clean sheets until safe moisture levels are reached (around 12-14% for cereals; drier for pulses and oilseeds).",
+      "Cool sun-dried grain in shade before bagging so condensation does not form inside sacks.",
+      "Clean storage rooms, seal cracks, and stack bags on wooden dunnage away from damp floors and walls."
+    ],
+    "keywords": [
+      "post harvest",
+      "storage",
+      "godown",
+      "weevil",
+      "mould",
+      "drying",
+      "moisture",
+      "bags"
+    ],
+    "source_name": "ICAR & ICAR-NRRI Post-Harvest Guidelines",
+    "source_url": "https://icar.org.in/",
+    "updated_date": "2026-12-06",
+    "needs_verification": false
+  }
+]

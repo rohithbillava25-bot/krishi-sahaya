@@ -1,0 +1,89 @@
+[
+  {
+    "id": "kb_chickpea_rabi",
+    "crop": "chickpea",
+    "topic": "pest_disease",
+    "season": "Rabi / Winter (December)",
+    "region": "North & Central Karnataka",
+    "title": "Rabi Chickpea (Bengal Gram) Pod Borer and Wilt Management",
+    "summary": "December intercultivation, Fusarium wilt sanitation, and pod borer IPM for chickpea in Karnataka.",
+    "steps": [
+      "Complete shallow intercultivation around 30 to 35 days after sowing to control weeds and conserve winter soil moisture.",
+      "Rogue out wilted plants cleanly from moisture-stressed patches and avoid excess irrigation that worsens root rot.",
+      "Install pheromone traps and bird perches in the field to monitor and suppress Helicoverpa pod borer early.",
+      "Avoid unnecessary prophylactic sprays; if pod borer crosses local thresholds, obtain an approved biological or chemical recommendation from your KVK or agriculture officer."
+    ],
+    "keywords": [
+      "chickpea",
+      "bengal gram",
+      "chana",
+      "kadale",
+      "pod borer",
+      "helicoverpa",
+      "wilt",
+      "rabi pulse"
+    ],
+    "source_name": "UAS Dharwad & IMD Agromet Advisories",
+    "source_url": "https://uasd.edu/",
+    "updated_date": "2026-12-06",
+    "needs_verification": false
+  },
+  {
+    "id": "kb_groundnut_pegging",
+    "crop": "groundnut",
+    "topic": "crop_advisory",
+    "season": "Rabi / Irrigated Winter (December)",
+    "region": "All Karnataka",
+    "title": "Groundnut Flowering, Pegging, and Leaf Spot Care",
+    "summary": "Moisture, calcium/gypsum support at pegging, and morning-dew Tikka leaf spot monitoring for groundnut.",
+    "steps": [
+      "Maintain adequate soil moisture during flowering and pegging so pegs can penetrate the soil and form pods.",
+      "Apply gypsum as recommended in your district package of practices at the pegging stage along with light earthing-up for proper pod filling.",
+      "Avoid disturbing the soil with deep hoeing once pegging begins.",
+      "Inspect older lower leaves for dark circular Tikka leaf spots or rust, especially after heavy morning dew; consult KVK for management if spots spread upward."
+    ],
+    "keywords": [
+      "groundnut",
+      "peanut",
+      "kadlekayi",
+      "pegging",
+      "gypsum",
+      "tikka",
+      "leaf spot",
+      "rust"
+    ],
+    "source_name": "UAS Dharwad & UAS Bangalore",
+    "source_url": "https://uasd.edu/",
+    "updated_date": "2026-12-06",
+    "needs_verification": false
+  },
+  {
+    "id": "kb_sunflower_rabi",
+    "crop": "sunflower",
+    "topic": "crop_advisory",
+    "season": "Rabi / Winter (December)",
+    "region": "North & Central Karnataka",
+    "title": "Sunflower Pollination Support and Head Borer Watch",
+    "summary": "Improving seed filling in Rabi sunflower through morning pollination support and monitoring flowering pests.",
+    "steps": [
+      "During peak flowering, support pollination between 8:00 AM and 11:00 AM by gently rubbing flower heads with a soft cloth or placing honeybee hives nearby.",
+      "Avoid spraying broad-spectrum insecticides during active morning bee foraging hours.",
+      "Maintain uniform soil moisture during head development and seed filling without over-watering.",
+      "Monitor developing flower heads for head borer and mirid bugs; contact your KVK or RSK officer before choosing a spray."
+    ],
+    "keywords": [
+      "sunflower",
+      "suryakanthi",
+      "pollination",
+      "hand pollination",
+      "chaffy seeds",
+      "head borer",
+      "mirid bug",
+      "bees"
+    ],
+    "source_name": "Karnataka Dept. of Agriculture & ICAR Advisories",
+    "source_url": "https://raitamitra.karnataka.gov.in/",
+    "updated_date": "2026-12-06",
+    "needs_verification": false
+  }
+]

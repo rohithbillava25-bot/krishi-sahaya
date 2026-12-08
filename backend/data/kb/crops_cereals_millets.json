@@ -1,0 +1,182 @@
+[
+  {
+    "id": "kb_ragi_blast",
+    "crop": "ragi",
+    "topic": "pest_disease",
+    "season": "Kharif / Rabi (December dew)",
+    "region": "South & Central Karnataka",
+    "title": "Ragi Leaf and Neck Blast Management",
+    "summary": "Spindle-shaped spots with grey centres and brown margins on ragi leaves indicate blast disease, which spreads during cool, humid, or dewy weather.",
+    "steps": [
+      "Inspect leaves, nodes, and earhead necks early in the morning for spindle-shaped spots or dark neck lesions.",
+      "Remove and destroy heavily infected plant debris away from the field; avoid dumping diseased straw in irrigation channels.",
+      "Stop excess nitrogen (urea) top-dressing, because lush, soft foliage makes blast spread faster.",
+      "Maintain clean bunds and proper spacing/air circulation for irrigated or rabi-sown ragi.",
+      "For next sowing, choose blast-resistant GPU-series varieties recommended for your Karnataka zone.",
+      "If infection is spreading, get a site-specific fungicide recommendation from your local KVK or Raitha Samparka Kendra (RSK) officer and strictly follow the product label."
+    ],
+    "keywords": [
+      "ragi",
+      "finger millet",
+      "spindle shaped spots",
+      "leaf spots",
+      "blast",
+      "neck blast",
+      "grey centre",
+      "fungus",
+      "dew"
+    ],
+    "source_name": "UAS Bangalore & ICAR-IIMR Package of Practices",
+    "source_url": "https://uasbangalore.edu.in/",
+    "updated_date": "2026-12-06",
+    "needs_verification": false
+  },
+  {
+    "id": "kb_ragi_rabi_care",
+    "crop": "ragi",
+    "topic": "crop_advisory",
+    "season": "Rabi / Winter (December)",
+    "region": "South & Central Karnataka",
+    "title": "Rabi and Irrigated Ragi Management (December)",
+    "summary": "Guidance for irrigated winter ragi establishment, balanced nutrition, and moisture conservation in Karnataka.",
+    "steps": [
+      "Sow or transplant only varieties recommended for your agro-climatic zone in Karnataka.",
+      "Keep the field weed-free during the first 30 days after sowing or transplanting with shallow intercultivation.",
+      "Apply balanced organic manure and NPK based on your Soil Health Card rather than excess nitrogen alone.",
+      "Give light, scheduled irrigation during active tillering and flowering if winter rains are absent, avoiding waterlogging."
+    ],
+    "keywords": [
+      "ragi",
+      "rabi ragi",
+      "winter ragi",
+      "irrigated ragi",
+      "tillering",
+      "weeding",
+      "fertilizer"
+    ],
+    "source_name": "UAS Bangalore & ICAR-IIMR",
+    "source_url": "https://www.millets.res.in/",
+    "updated_date": "2026-12-06",
+    "needs_verification": false
+  },
+  {
+    "id": "kb_paddy_harvest_rabi",
+    "crop": "paddy",
+    "topic": "crop_advisory",
+    "season": "Post-Kharif / Rabi Nursery (December)",
+    "region": "All Karnataka (Command Areas & Coastal)",
+    "title": "Paddy Post-Harvest Drying and Rabi Nursery Care",
+    "summary": "Safe grain drying after Kharif paddy harvest and healthy nursery preparation for Rabi/summer paddy in Karnataka command areas.",
+    "steps": [
+      "After harvesting mature Kharif paddy, sun-dry the grain cleanly on tarpaulins or drying floors until safe storage moisture (about 12-14%) is reached.",
+      "Store dried grain in clean, dry bags raised on wooden pallets away from damp walls.",
+      "For Rabi paddy nurseries in command areas, select certified seed of varieties suited to your district and duration.",
+      "Maintain proper drainage in nursery beds and protect seedlings against cold night stress with thin water management.",
+      "Watch standing or late-harvested paddy for neck blast and leaf roller; consult your local KVK or agriculture officer before applying any crop protection chemical."
+    ],
+    "keywords": [
+      "paddy",
+      "rice",
+      "bhatta",
+      "harvest",
+      "drying",
+      "storage",
+      "rabi nursery",
+      "leaf roller",
+      "neck blast"
+    ],
+    "source_name": "ICAR-National Rice Research Institute (NRRI) & UAS Bangalore",
+    "source_url": "https://nrri.in/",
+    "updated_date": "2026-12-06",
+    "needs_verification": false
+  },
+  {
+    "id": "kb_maize_faw_rabi",
+    "crop": "maize",
+    "topic": "pest_disease",
+    "season": "Rabi / Irrigated (December)",
+    "region": "All Karnataka",
+    "title": "Rabi Maize Care and Fall Armyworm Scouting",
+    "summary": "December management for Rabi/irrigated maize, focusing on weed control, earthing-up, and early scouting for Fall Armyworm.",
+    "steps": [
+      "Keep the maize field weed-free during the first 30 to 45 days after sowing using timely intercultivation.",
+      "Complete earthing-up along rows after side-dressing recommended nitrogen so plants stay anchored.",
+      "Scout whorls twice a week for small pinholes, papery window-feeding, or sawdust-like frass from Fall Armyworm.",
+      "Hand-pick visible egg masses and larvae in early stages and install pheromone traps for monitoring.",
+      "If whorl damage spreads, contact your KVK or Raitha Samparka Kendra officer for a site-specific biological or CIB&RC-approved whorl treatment recommendation and follow the label."
+    ],
+    "keywords": [
+      "maize",
+      "corn",
+      "fall armyworm",
+      "faw",
+      "whorl",
+      "pinholes",
+      "earthing up",
+      "worm",
+      "caterpillar"
+    ],
+    "source_name": "Karnataka Dept. of Agriculture (Raita Mitra) & UAS Bangalore",
+    "source_url": "https://raitamitra.karnataka.gov.in/",
+    "updated_date": "2026-12-06",
+    "needs_verification": false
+  },
+  {
+    "id": "kb_jowar_rabi",
+    "crop": "jowar",
+    "topic": "crop_advisory",
+    "season": "Rabi / Winter (December)",
+    "region": "North Karnataka (Dharwad, Vijayapura, Kalaburagi, Raichur)",
+    "title": "Rabi Jowar Moisture Conservation and Pest Watch",
+    "summary": "December guidance for rainfed and irrigated Rabi sorghum in northern Karnataka dry zones.",
+    "steps": [
+      "Conserve residual soil moisture through shallow intercultivation and soil mulching between rows to close soil cracks.",
+      "If irrigation is available, prioritize life-saving irrigation at flag-leaf and flowering stages.",
+      "Inspect late-sown plants for dead-hearts caused by shoot fly or stem borer and remove affected seedlings.",
+      "Check the underside of leaves for aphids during cool December nights; seek KVK advice if sticky honeydew or heavy colonies appear."
+    ],
+    "keywords": [
+      "jowar",
+      "sorghum",
+      "jola",
+      "rabi jowar",
+      "shoot fly",
+      "aphids",
+      "moisture conservation",
+      "north karnataka"
+    ],
+    "source_name": "UAS Dharwad & ICAR-IIMR",
+    "source_url": "https://uasd.edu/",
+    "updated_date": "2026-12-06",
+    "needs_verification": false
+  },
+  {
+    "id": "kb_wheat_rabi",
+    "crop": "wheat",
+    "topic": "crop_advisory",
+    "season": "Rabi / Winter (December)",
+    "region": "North Karnataka (Dharwad, Belagavi, Bagalkote, Vijayapura)",
+    "title": "Rabi Wheat Critical Irrigation and Tillering Care",
+    "summary": "December irrigation and nutrient timing for timely-sown Rabi wheat at Crown Root Initiation (CRI) and tillering.",
+    "steps": [
+      "Provide the first critical irrigation at the Crown Root Initiation (CRI) stage, around 20 to 25 days after sowing.",
+      "Avoid waterlogging by levelling irrigation beds cleanly.",
+      "Apply recommended top-dressed nitrogen soon after the first irrigation based on your Soil Health Card.",
+      "Control early winter weeds before tillering closes the canopy, and watch for leaf rust pustules."
+    ],
+    "keywords": [
+      "wheat",
+      "godhi",
+      "cri",
+      "crown root initiation",
+      "tillering",
+      "rabi wheat",
+      "first irrigation",
+      "rust"
+    ],
+    "source_name": "UAS Dharwad Package of Practices",
+    "source_url": "https://uasd.edu/",
+    "updated_date": "2026-12-06",
+    "needs_verification": false
+  }
+]
